@@ -10,7 +10,6 @@ public class student {
     public double physics;
     public double chemistry;
 
-
     //constructor
     public student(){
     }
@@ -25,7 +24,6 @@ public class student {
         this.math = math;
         this.physics = physics;
         this.chemistry = chemistry;
-
     }
 
     //getId
